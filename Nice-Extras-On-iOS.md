@@ -21,6 +21,7 @@
 > 1. while in nameofdirectory: git status
 > 2. First time Set username: git config user.name <yourname>
 > 3. First time Set e-mail address: git config user.email "yourname@your.email.com"
+> 3. You may need to use a Personal Access Token, [read more...](https://www.geeksforgeeks.org/git/how-to-fix-support-for-password-authentication-was-removed/)
 > 4. Add all files into the commit: git add .
 > 5. Commit: git commit -m "Commit comments"
 > 6. Push: git push

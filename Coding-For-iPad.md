@@ -8,3 +8,5 @@
 > 3. Scroll down and download the artifacts for your OSes
 ### Discoveries
 1. width, height, fullscreen in conf.lua settings seem to be ignored, always defaults to fullscreen
+### Touch Target Sizing
+1. Using guideline 1cm x 1cm, [read more...](https://www.nngroup.com/articles/touch-target-size/)

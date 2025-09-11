@@ -8,7 +8,6 @@
 > 3. Scroll down and download the artifacts for your OSes
 ### Discoveries
 1. width, height, fullscreen in conf.lua settings seem to be ignored, always defaults to fullscreen
-2. conf.lua settings that seem to work well are fullscreen=true, type="desktop"
-3. When starting and only capturing single touch point from user, mouse is not detected. After 2 finger tap detected, mouse is detected and continues to track single touch point as mouse movement. 2 finger tap = mouse button 1 pressed.
+2. conf.lua settings that seem to work well are fullscreen=true, type="desktop" 
 ### Touch Target Sizing
 1. Using guideline 1cm x 1cm, [read more...](https://www.nngroup.com/articles/touch-target-size/)

@@ -6,5 +6,5 @@
 ## Transfer the file
 1. Send your .love file to your iOS device (I use [AirDrop](https://support.apple.com/en-sg/guide/mac-help/mh35868/mac) from my dev MacBook to the iPad)
 2. On your iOS device receiving the .love file, choose **Open with... love2d-studio**
-## Run the file on iOS
+## Test the file on iOS
 1. Your .love file should appear in a list on the left, tap the **3 dots** on the right of the filename and select **Run**

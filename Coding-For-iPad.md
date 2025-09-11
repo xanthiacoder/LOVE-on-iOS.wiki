@@ -11,3 +11,5 @@
 2. conf.lua settings that seem to work well are fullscreen=true, type="desktop" 
 ### Touch Target Sizing
 1. Using guideline 1cm x 1cm, [read more...](https://www.nngroup.com/articles/touch-target-size/)
+### Supporting different screen sizes
+1. Referencing screen resolutions at https://iosref.com/res

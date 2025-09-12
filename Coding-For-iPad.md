@@ -6,6 +6,7 @@
 > 1. Navigate to [GitHub Actions](https://github.com/love2d/love/actions)
 > 2. Select the latest workflow run
 > 3. Scroll down and download the artifacts for your OSes
+5. Do change Name in "Identity and Type" to your app's name
 ### Discoveries
 1. width, height, fullscreen in conf.lua settings seem to be ignored, always defaults to fullscreen
 2. conf.lua settings that seem to work well are fullscreen=true, type="desktop" 
